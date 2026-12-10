@@ -11,7 +11,7 @@ boton.addEventListener("click", function() {
 
     sobre.style.display = "none";
 
-    boton.textContent = "¡Mi regalo está abierto! ❤️";
+    boton.textContent = "¡My gift for you, my love! ❤️";
 
 });
 // Visor de fotografías
